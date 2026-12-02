@@ -22,4 +22,6 @@ The SQL scripts cover data checks and churn analysis by overall rate, geography,
 The Power BI report includes Overview, Churn Analysis, and Key Findings pages.
 
 ## Data
-Customer-level data files are not included in this repository.
+Dataset source: [Bank Customer Churn on Kaggle](https://www.kaggle.com/datasets/radheshyamkollipara/bank-customer-churn).
+
+The dataset is not included in this repository.
